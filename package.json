@@ -1,0 +1,28 @@
+{
+  "name": "@ttsainpm/tts-telegram-bot",
+  "version": "0.1.0",
+  "description": "TTS.ai Telegram bot. /speak, /voice, /model commands synthesize speech via the TTS.ai REST API and reply with a voice message.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --check src/index.js && echo 'syntax ok'"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ttsaigit/tts-telegram-bot.git"
+  },
+  "keywords": ["tts", "text-to-speech", "telegram", "telegram-bot", "tts-ai"],
+  "author": "TTS.ai <hello@tts.ai>",
+  "license": "Apache-2.0",
+  "homepage": "https://tts.ai",
+  "bugs": {
+    "url": "https://github.com/ttsaigit/tts-telegram-bot/issues"
+  }
+}
